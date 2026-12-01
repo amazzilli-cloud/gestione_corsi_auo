@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: gestionale-corsi-auo
+    runtime: docker
+    plan: starter
+    region: frankfurt
+    healthCheckPath: /_stcore/health
+    disk:
+      name: gestionale-data
+      mountPath: /app/data
+      sizeGB: 1
+    envVars:
+      - key: GESTIONE_CORSI_SERVER_MODE
+        value: "1"
+      - key: GESTIONE_CORSI_DB_PATH
+        value: /app/data/rendicontazione_v2.db
+      - key: GESTIONE_CORSI_PASSWORD
+        generateValue: true

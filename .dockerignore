@@ -1,0 +1,13 @@
+.venv/
+.venv_local/
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.db-wal
+*.db-shm
+.env
+.streamlit/secrets.toml
+data/
+backups/
+tests/

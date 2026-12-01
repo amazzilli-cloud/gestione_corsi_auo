@@ -1,0 +1,7 @@
+streamlit>=1.38.0
+pydantic>=2.8.0
+pandas>=2.2.0
+openpyxl>=3.1.0
+pulp==2.7.0
+fpdf>=1.7.2
+xlrd>=2.0.1
